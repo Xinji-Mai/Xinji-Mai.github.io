@@ -1,0 +1,14 @@
+---
+layout: research
+title: "Blog"
+title_zh: "博客"
+kicker: "BLOG"
+kicker_zh: "博客"
+permalink: /blog/
+---
+<link rel="stylesheet" href="{{ '/assets/css/blog.css' | relative_url }}?v=20261208">
+<section class="blog-index" aria-label="Blog posts / 博客文章">
+{%- for post in site.posts -%}
+<a class="post-row" href="{{ post.url | relative_url }}"><strong><span class="i18n-en">{{ post.title }}</span><span class="i18n-zh">{{ post.title_zh | default: post.title }}</span></strong><time datetime="{{ post.date | date: '%Y-%m-%d' }}"><span class="i18n-en">{{ post.date | date: '%b %-d, %Y' }}</span><span class="i18n-zh">{{ post.date | date: '%Y-%m-%d' }}</span></time></a>
+{%- endfor -%}
+</section>

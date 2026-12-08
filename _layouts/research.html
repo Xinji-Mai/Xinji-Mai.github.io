@@ -39,10 +39,12 @@
     <nav class="main-nav" aria-label="Main navigation / 主导航">
       {%- assign publication_prefix = page.url | slice: 0, 13 -%}
       {%- assign project_prefix = page.url | slice: 0, 11 -%}
+      {%- assign blog_prefix = page.url | slice: 0, 6 -%}
       <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}><span class="i18n-en">About</span><span class="i18n-zh">关于</span></a>
       <a href="{{ '/publications/' | relative_url }}" {% if page.url == '/publications/' %}aria-current="page"{% elsif publication_prefix == '/publication/' %}aria-current="location"{% endif %}><span class="i18n-en">Publications</span><span class="i18n-zh">论文</span></a>
       <a href="{{ '/portfolio/' | relative_url }}" {% if page.url == '/portfolio/' %}aria-current="page"{% elsif project_prefix == '/portfolio/' %}aria-current="location"{% endif %}><span class="i18n-en">Projects</span><span class="i18n-zh">项目</span></a>
       <a href="{{ '/models/' | relative_url }}" {% if page.url == '/models/' %}aria-current="page"{% endif %}><span class="i18n-en">Models</span><span class="i18n-zh">模型</span></a>
+      <a href="{{ '/blog/' | relative_url }}" {% if page.url == '/blog/' %}aria-current="page"{% elsif blog_prefix == '/blog/' %}aria-current="location"{% endif %}><span class="i18n-en">Blog</span><span class="i18n-zh">博客</span></a>
       <a href="{{ '/cv/' | relative_url }}" {% if page.url == '/cv/' %}aria-current="page"{% endif %}><span class="i18n-en">CV</span><span class="i18n-zh">简历</span></a>
       <a class="game-nav" href="{{ '/game/' | relative_url }}" {% if page.url == '/game/' %}aria-current="page"{% endif %}><span class="i18n-en">Game</span><span class="i18n-zh">小游戏</span></a>
       <span class="nav-lens" aria-hidden="true"></span>
